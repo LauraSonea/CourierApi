@@ -1,0 +1,6 @@
+@SCourierApi_HostAddress = http://localhost:5287
+
+GET {{CourierApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
